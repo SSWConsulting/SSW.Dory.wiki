@@ -4,7 +4,7 @@ We chose to go with a low-code solution because it is much easier to get it up-a
 The alternative solution was to do it in C# .Net. 
 
 # Website
-We chose decided to go with a static website because we wanted custom styling, good SEO and low ongoing costs.
+We chose to go with a static website because we wanted custom styling, good SEO and low ongoing costs.
 
 We decided to go with Next.js over Jekyll or Gatsby or Astro or Wordpress as it allowed for more custom styling and it is a more popular framework.
 
