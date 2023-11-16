@@ -6,5 +6,5 @@ SSW Dory is composed of two pieces of work:
 
 It's important to us to have a smooth editing experience that all of our employees can participate in.
 
-- Updating the Power Automate solution is easy!
-- Updating the website is easy!
+- Updating the Power Automate solution is easy! See [Power Automate Flows](./Power-Automate-Flows.md) for more information.
+- Updating the website is easy! See `Instructions Compile (F5 experience)` for more information.
