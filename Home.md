@@ -2,5 +2,5 @@
 # Welcome to the SSW.Dory wiki!
 It's important to us to have a smooth editing experience that all of our employees can participate in.
 
-- Updating the Power Automate flow is easy!
+- Updating the Power Automate solution is easy!
 - Updating the website is easy!
