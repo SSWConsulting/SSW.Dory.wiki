@@ -19,7 +19,7 @@ We use the following solution for our flows:
 **Figure: Steps to get on to `SSW.Dory` solution**
 
 ### 3. Flows
-Currently, we are using the following flows for our website:
+Currently, we are using the following flows for our solution:
  - `SSW.Dory`
     This is responsible for controlling all the flows
 
