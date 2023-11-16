@@ -12,6 +12,6 @@ Similarly, if a pull request in GitHub isn't merged in time, it may become stale
 
 ## Statement of Intent
 
-The intent of this project...
+The intent of this project is to create a low-code solution in Microsoft Power Automate. This solution will be generalised so that other companies can use it. 
 
 See [Alternative Solutions Considered](./Alternative-Solutions-Considered.md) for more information.
