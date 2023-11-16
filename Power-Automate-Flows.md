@@ -16,4 +16,25 @@ We use the following solution for our flows:
 
 <img width="1725" alt="image" src="https://github.com/SSWConsulting/SSW.Dory/assets/41951199/27597db1-42b0-4adc-965e-a4552bdd6d22">
 
-**Figure: Steps to get on to `SSW.Dory` solution** 
+**Figure: Steps to get on to `SSW.Dory` solution**
+
+### 3. Flows
+Currently, we are using the following flows for our website:
+ - `SSW.Dory`
+    This is responsible for controlling all the flows
+
+ - `SSW.Dory.Emailing`
+This is responsible for sending email notifications to the targeted people
+
+ - `SSW.Dory.GitHub`
+    This is responsible for finding PRs in SSW GitHub repos that have been open for longer than a certain period of time
+
+ - `SSW.Dory.SharePoint`
+    This is responsible for finding SharePoint pages that have been left checked-out
+
+<img width="1725" alt="image" src="https://github.com/SSWConsulting/SSW.Dory/assets/41951199/0c43eb3c-c0f3-4ed8-bd2b-7de6e5933ca1">
+
+**Figure: Flows in the solutions**
+
+### 4. Deployment 
+We are using CRM pipeline to deploy the `SSW.Dory` solution, Please follow the steps mentioned on - https://dev.azure.com/ssw2/SSW.CRM
