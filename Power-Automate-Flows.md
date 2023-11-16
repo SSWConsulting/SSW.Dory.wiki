@@ -1,6 +1,6 @@
 To effectively work with Power Automate flows, whether for new development or modifying existing flows, it is important to follow these essential steps:
 
-### 1. Get SSW Dory's Power Apps Access from the SysAdmins for the following environments:
+### 1. Get SSW Dory's Power Apps Access from the SysAdmins for the following environments
 
   - `SSW Development` ( Where we develop or modify existing flows )
   - `SSW UAT` ( Where we deploy our flows through the pipeline to test them before deploying them to production )
@@ -11,7 +11,7 @@ To effectively work with Power Automate flows, whether for new development or mo
 **Figure: Accessible environments on Power Apps**
 
 ### 2. Choose the right solution:
-We use the following solution for our flows: 
+We use the following solution for our flows
 - `SSW.Dory` 
 
 <img width="1725" alt="image" src="https://github.com/SSWConsulting/SSW.Dory/assets/41951199/27597db1-42b0-4adc-965e-a4552bdd6d22">
