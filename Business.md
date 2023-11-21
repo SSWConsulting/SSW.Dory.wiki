@@ -1,4 +1,4 @@
-The purpose of SSW.Dory is to streamline collaboration and reduce roadblocks in your daily operations. It currently does this by identifying SharePoint pages that have been left checked-out and GitHub pull requests that have been left open for too long. There is room in the future to extend this to other forms of blockers.
+The purpose of SSW.Dory is to streamline collaboration and reduce roadblocks in your daily operations. It can identify SharePoint pages that have been left checked-out or GitHub pull requests that have been left open for too long. There is room in the future to extend this to other forms of blockers.
 
 ## The Problem
 Once a page in SharePoint has been checked-out for editing by someone, they are the only person allowed to make changes. If they forget to check this page back in and someone else needs to edit it, then the the other person is blocked.
