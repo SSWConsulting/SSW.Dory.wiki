@@ -8,7 +8,7 @@ Similarly, if a pull request in GitHub isn't merged in time, it may become stale
 ## The Goals
 
 - Create a low-code solution to identify these blockers and be able to notify the relevant people
-- Generalise this solution so that other companies are able to use it
+- Productise this solution so that other companies are able to use it
 
 ## Statement of Intent
 
