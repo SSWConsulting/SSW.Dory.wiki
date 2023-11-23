@@ -39,6 +39,6 @@ This is responsible for sending email notifications to the targeted people
 ### 4. Deployment 
 We are using CRM pipeline to deploy the `SSW.Dory` solution, Please follow the steps mentioned on - https://dev.azure.com/ssw2/SSW.CRM
 
-## Watch the demo:
+## Watch the explanation:
 [<img width="1000" alt="image" src="https://github.com/SSWConsulting/SSW.Dory/assets/41951199/88249a52-58b6-4967-a47c-90b82a20b7c6">
 ](https://www.youtube.com/watch?v=18gMandC6DI)
