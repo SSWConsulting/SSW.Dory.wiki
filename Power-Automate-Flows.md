@@ -3,9 +3,9 @@ To effectively work with Power Automate flows, whether for new development or mo
 ### 1. Get access to SSW Dory's Power Apps
 
 In order to get access to Dory's Power Automate solution, you need to get access to all of SSW's Power Automate solutions.  
-1. Follow the steps on this page: [Axure Devops | SSW2 | Wiki | How To Develop and Deploy Power Apps Solution With Azure DevOps](https://dev.azure.com/ssw2/SSW.CRM/_wiki/wikis/SSW.CRM.wiki/136/How-To-Develop-and-Deploy-Power-Apps-Solution-With-Azure-DevOps)
+1. Follow the steps on this page: [Azure Devops | SSW2 | Wiki | How To Develop and Deploy Power Apps Solution With Azure DevOps](https://dev.azure.com/ssw2/SSW.CRM/_wiki/wikis/SSW.CRM.wiki/136/How-To-Develop-and-Deploy-Power-Apps-Solution-With-Azure-DevOps)
 
-You will then get access to 3 environments:
+You can request access to any of the following 3 environments - but usually only the Development one is enough:
 
   - `SSW Development` ( Where we develop or modify existing flows )
   - `SSW UAT` ( Where we deploy our flows through the pipeline to test them before deploying them to production )
